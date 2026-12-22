@@ -48,7 +48,7 @@ Hybrid X25519 + ML-KEM TLS and ML-DSA certificates throughout, one container ima
 
 | Project | Description |
 | --- | --- |
-| [**proxy-encryptors**](https://github.com/pablorejo/proxy-encryptors) | ETSI GS QKD 004 proxy over TCP. Serves ETSI 004 and binary HQS clients and fetches key material from an ETSI 014 KME over mTLS. |
+| [**proxy-etsi004-etsi014**](https://github.com/pablorejo/proxy-etsi004-etsi014) | ETSI GS QKD 004 proxy over TCP. Serves ETSI 004 and binary HQS clients and fetches key material from an ETSI 014 KME over mTLS. |
 | [**qkd-plugins-strongswan**](https://github.com/pablorejo/qkd-plugins-strongswan) | strongSwan plugins that use quantum key distribution for IKE key establishment. |
 | [**squidasm**](https://github.com/pablorejo/squidasm) | Fork of SquidASM adding an E91 entanglement-based QKD protocol implementation. |
 | [**OPEN5gsAndUerasimAWS**](https://github.com/pablorejo/OPEN5gsAndUerasimAWS) | Deployment of an Open5GS core with UERANSIM on AWS. |
